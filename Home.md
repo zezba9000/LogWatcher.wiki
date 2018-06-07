@@ -6,4 +6,4 @@
 -emailsmtpport=587<br>
 -emailusername=<Username><br>
 -emailpassword=<Password><br>
--tab="<path to file>" <<<NOTE: you can pass multiple "tab" args.<br>
+-tab="<path to file>"   (NOTE: you can pass multiple "tab" args.)<br>
