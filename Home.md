@@ -1,1 +1,1 @@
-Look at README.mb for more info.
+Look at README.md for more info.
